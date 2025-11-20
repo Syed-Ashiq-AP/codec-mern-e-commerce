@@ -1,17 +1,19 @@
 .admin-orders {
-  max-width: 1400px;
+  max-width: 1440px;
   margin: 2rem auto;
   padding: 0 2rem;
 }
 
 .admin-orders h1 {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+  font-weight: 700;
 }
 
 .orders-table-wrapper {
   background: white;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
   overflow-x: auto;
 }
 
@@ -22,20 +24,29 @@
 
 .orders-table th {
   text-align: left;
-  padding: 1rem;
-  background-color: #2c3e50;
-  color: white;
+  padding: 1.125rem 1.25rem;
+  background-color: var(--bg-gray);
+  color: var(--text-dark);
   font-weight: 600;
+  font-size: 0.9rem;
+  border-bottom: 2px solid var(--border-color);
 }
 
 .orders-table td {
-  padding: 1rem;
-  border-bottom: 1px solid #ecf0f1;
+  padding: 1.125rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
 }
 
 .status-select {
-  padding: 0.5rem;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  cursor: pointer;
+  padding: 0.625rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: var(--primary-color);
 }

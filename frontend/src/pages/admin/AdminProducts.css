@@ -1,17 +1,17 @@
 .admin-products {
-  max-width: 1400px;
+  max-width: 1440px;
   margin: 2rem auto;
   padding: 0 2rem;
 }
 
 .page-header {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
 }
 
 .products-table-wrapper {
   background: white;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
   overflow-x: auto;
 }
 
@@ -22,51 +22,61 @@
 
 .products-table th {
   text-align: left;
-  padding: 1rem;
-  background-color: #2c3e50;
-  color: white;
+  padding: 1.125rem 1.25rem;
+  background-color: var(--bg-gray);
+  color: var(--text-dark);
   font-weight: 600;
+  font-size: 0.9rem;
+  border-bottom: 2px solid var(--border-color);
 }
 
 .products-table td {
-  padding: 1rem;
-  border-bottom: 1px solid #ecf0f1;
+  padding: 1.125rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
 }
 
 .stock-input {
-  width: 80px;
-  padding: 0.5rem;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  width: 90px;
+  padding: 0.625rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.stock-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
 }
 
 .status-badge {
-  padding: 0.25rem 0.75rem;
-  border-radius: 4px;
+  padding: 0.375rem 0.875rem;
+  border-radius: 6px;
   font-size: 0.85rem;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .status-badge.active {
-  background-color: #27ae60;
-  color: white;
+  background-color: #d1fae5;
+  color: #065f46;
 }
 
 .status-badge.inactive {
-  background-color: #e74c3c;
-  color: white;
+  background-color: #fee2e2;
+  color: #991b1b;
 }
 
 .toggle-btn {
-  padding: 0.5rem 1rem;
-  background-color: #3498db;
+  padding: 0.625rem 1.25rem;
+  background-color: var(--primary-color);
   color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color 0.3s;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
 }
 
 .toggle-btn:hover {
-  background-color: #2980b9;
+  background-color: var(--primary-hover);
 }
